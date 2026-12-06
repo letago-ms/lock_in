@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">lock_in</string>
+    <string name="app_name">Bible Focus</string>
+    <string name="accessibility_service_name">Bible Focus app lock</string>
+    <string name="accessibility_service_description">Opens YouVersion during scheduled Bible focus periods and redirects other apps.</string>
 </resources>
